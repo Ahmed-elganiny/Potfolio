@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ahmed Marzouk Mabrouk Elgenaeny — Cybersecurity Engineer</title>
+    <!-- Tailwind CDN for utility classes (play CDN) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <!-- Custom styles -->
+    <link rel="stylesheet" href="style.css" />
+    <style>
+        :root {
+            color-scheme: dark;
+        }
+    </style>
+</head>
+
+<body class="bg-neutral-900 text-slate-200 antialiased scroll-smooth">
+
+    <!-- NAVBAR -->
+    <header id="top" class="fixed w-full z-50">
+        <nav id="navbar" class="transition-colors duration-300 bg-transparent">
+            <div class="container mx-auto px-4 py-3 flex items-center justify-between">
+                <a href="#top" class="flex items-center gap-3 text-neon">
+                    <div
+                        class="w-10 h-10 rounded-full bg-gradient-to-tr from-blue-800 to-cyan-500 flex items-center justify-center shadow-neon">
+                        <i class="fa-solid fa-shield-halved text-white"></i>
+                    </div>
+                    <div>
+                        <div class="text-sm font-semibold">Ahmed Marzouk</div>
+                        <div class="text-xs text-slate-300">Cybersecurity Engineer</div>
+                    </div>
+                </a>
+
+                <button id="burger" class="md:hidden text-slate-200 text-2xl">
+                    <i class="fa fa-bars"></i>
+                </button>
+
+                <ul id="nav-links" class="hidden md:flex gap-6 items-center text-sm">
+                    <li><a class="nav-link" href="#home">Home</a></li>
+                    <li><a class="nav-link" href="#about">About</a></li>
+                    <li><a class="nav-link" href="#skills">Skills</a></li>
+                    <li><a class="nav-link" href="#projects">Projects</a></li>
+                    <li><a class="nav-link" href="#timeline">Experience</a></li>
+                    <li><a class="nav-link" href="#services">Services</a></li>
+                    <li><a class="nav-link btn btn-sm btn-outline-light" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+
+            <!-- Mobile menu -->
+            <div id="mobile-menu" class="md:hidden hidden bg-black/40 backdrop-blur-lg">
+                <ul class="flex flex-col p-4 gap-3">
+                    <li><a class="nav-link block py-2" href="#home">Home</a></li>
+                    <li><a class="nav-link block py-2" href="#about">About</a></li>
+                    <li><a class="nav-link block py-2" href="#skills">Skills</a></li>
+                    <li><a class="nav-link block py-2" href="#projects">Projects</a></li>
+                    <li><a class="nav-link block py-2" href="#timeline">Experience</a></li>
+                    <li><a class="nav-link block py-2" href="#services">Services</a></li>
+                    <li><a class="nav-link block py-2" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- HERO -->
+    <section id="home" class="min-h-screen flex items-center" aria-label="Hero">
+        <div class="absolute inset-0 -z-10 animated-bg"></div>
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-2 gap-8 items-center">
+                <div>
+                    <p class="text-cyan-300 mb-2">Hello, I am</p>
+                    <h1 class="text-4xl md:text-6xl font-extrabold leading-tight neon-text">
+                        <span id="typing"></span>
+                    </h1>
+                    <h2 class="mt-3 text-lg md:text-2xl text-slate-300">
+                        <span class="text-cyan-400"> <span id="rotating"></span></span>
+                    </h2>
+
+                    <p class="mt-6 max-w-xl text-slate-300 reveal">
+                        A dedicated cybersecurity student and aspiring SOC Analyst focused on defensive security, threat
+                        detection, and incident response. Currently enrolled in the Digital Egypt Pioneers Initiative
+                        (DEPI) Round 4, I actively build hands-on skills in SIEM, log analysis, and Blue Team
+                        operations.
+                    </p>
+
+                    <div class="mt-6 flex gap-3">
+                        <a href="#" class="btn btn-primary shadow-lg">Download CV</a>
+                        <a href="#contact" class="btn btn-outline-light">Contact Me</a>
+                    </div>
+                </div>
+
+                <div class="p-6 bg-black/40 rounded-xl shadow-neon reveal">
+                    <div class="h-64 flex items-center justify-center text-slate-300">
+                        <img src="https://via.placeholder.com/420x260.png?text=Cyber+SOC" alt="project"
+                            class="rounded-lg" />
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="py-20">
+        <div class="container mx-auto px-4">
+            <h3 class="text-2xl font-semibold mb-6 neon-text">About Me</h3>
+            <p class="text-slate-300 max-w-3xl mb-6 reveal">I am a passionate cybersecurity student specializing in Blue
+                Team operations. I continuously learn practical defensive techniques, participate in the Digital Egypt
+                Pioneers Initiative (DEPI), and am committed to developing the skills required to operate within a
+                Security Operations Center (SOC). My focus is on monitoring, log analysis, incident response, and
+                improving detection capabilities to protect organizations.</p>
+
+            <div class="grid md:grid-cols-4 gap-4">
+                <div class="card p-4 bg-black/40 rounded-lg reveal">
+                    <h4 class="font-semibold text-cyan-300">Blue Team</h4>
+                    <p class="text-slate-300 text-sm">Defensive controls, monitoring and threat containment.</p>
+                </div>
+                <div class="card p-4 bg-black/40 rounded-lg reveal">
+                    <h4 class="font-semibold text-cyan-300">SOC Monitoring</h4>
+                    <p class="text-slate-300 text-sm">SIEM usage, alert tuning and incident detection.</p>
+                </div>
+                <div class="card p-4 bg-black/40 rounded-lg reveal">
+                    <h4 class="font-semibold text-cyan-300">Threat Hunting</h4>
+                    <p class="text-slate-300 text-sm">Proactive investigation to find hidden threats.</p>
+                </div>
+                <div class="card p-4 bg-black/40 rounded-lg reveal">
+                    <h4 class="font-semibold text-cyan-300">Incident Handling</h4>
+                    <p class="text-slate-300 text-sm">Triage, containment, eradication and recovery steps.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="py-20">
+        <div class="container mx-auto px-4">
+            <h3 class="text-2xl font-semibold mb-6 neon-text">Skills</h3>
+
+            <div class="mt-6 space-y-4">
+                <div class="skill" data-percent="85">
+                    <div class="flex justify-between mb-1"><span>Networking</span><span>85%</span></div>
+                    <div class="w-full bg-slate-800 rounded h-3">
+                        <div class="bar bg-cyan-500 h-3 rounded" style="width:0%"></div>
+                    </div>
+                </div>
+
+                <div class="skill" data-percent="80">
+                    <div class="flex justify-between mb-1"><span>Linux</span><span>80%</span></div>
+                    <div class="w-full bg-slate-800 rounded h-3">
+                        <div class="bar bg-blue-500 h-3 rounded" style="width:0%"></div>
+                    </div>
+                </div>
+
+                <div class="skill" data-percent="75">
+                    <div class="flex justify-between mb-1"><span>SIEM Tools</span><span>75%</span></div>
+                    <div class="w-full bg-slate-800 rounded h-3">
+                        <div class="bar bg-teal-400 h-3 rounded" style="width:0%"></div>
+                    </div>
+                </div>
+
+                <div class="skill" data-percent="70">
+                    <div class="flex justify-between mb-1"><span>Windows Logs</span><span>70%</span></div>
+                    <div class="w-full bg-slate-800 rounded h-3">
+                        <div class="bar bg-indigo-400 h-3 rounded" style="width:0%"></div>
+                    </div>
+                </div>
+
+                <div class="skill" data-percent="75">
+                    <div class="flex justify-between mb-1"><span>Incident Response</span><span>75%</span></div>
+                    <div class="w-full bg-slate-800 rounded h-3">
+                        <div class="bar bg-fuchsia-500 h-3 rounded" style="width:0%"></div>
+                    </div>
+                </div>
+
+                <div class="skill" data-percent="60">
+                    <div class="flex justify-between mb-1"><span>Python Basics</span><span>60%</span></div>
+                    <div class="w-full bg-slate-800 rounded h-3">
+                        <div class="bar bg-emerald-400 h-3 rounded" style="width:0%"></div>
+                    </div>
+                </div>
+
+                <div class="skill" data-percent="65">
+                    <div class="flex justify-between mb-1"><span>Web Security Fundamentals</span><span>65%</span></div>
+                    <div class="w-full bg-slate-800 rounded h-3">
+                        <div class="bar bg-amber-400 h-3 rounded" style="width:0%"></div>
+                    </div>
+                </div>
+
+                <div class="skill" data-percent="90">
+                    <div class="flex justify-between mb-1"><span>Problem Solving</span><span>90%</span></div>
+                    <div class="w-full bg-slate-800 rounded h-3">
+                        <div class="bar bg-cyan-300 h-3 rounded" style="width:0%"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="py-20">
+        <div class="container mx-auto px-4">
+            <h3 class="text-2xl font-semibold mb-6 neon-text">Security Projects</h3>
+            <div class="grid md:grid-cols-3 gap-6">
+                <!-- Project 1 -->
+                <div class="card p-4 bg-black/40 rounded-lg reveal">
+                    <h4 class="font-semibold text-lg text-cyan-300">Security Event Analytics Hub</h4>
+                    <p class="text-slate-300 text-sm">Advanced log aggregation and correlation platform for real-time
+                        threat detection, incident analysis, and security event visualization across distributed
+                        systems.</p>
+                    <p class="text-xs text-slate-400 mt-2">Technologies: Python, ELK Stack, Kibana, Docker</p>
+                    <div class="mt-3 flex gap-2">
+                        <a href="#" class="btn btn-sm btn-outline-light">Github</a>
+                        <a href="#" class="btn btn-sm btn-primary">Live Demo</a>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="card p-4 bg-black/40 rounded-lg reveal">
+                    <h4 class="font-semibold text-lg text-cyan-300">Infrastructure Security Scanner</h4>
+                    <p class="text-slate-300 text-sm">Comprehensive network mapping tool for asset discovery,
+                        vulnerability scanning, and security posture assessment with automated reporting for SOC teams.
+                    </p>
+                    <p class="text-xs text-slate-400 mt-2">Technologies: Go, Nmap, Python, CSV reports</p>
+                    <div class="mt-3 flex gap-2">
+                        <a href="#" class="btn btn-sm btn-outline-light">Github</a>
+                        <a href="#" class="btn btn-sm btn-primary">Live Demo</a>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="card p-4 bg-black/40 rounded-lg reveal">
+                    <h4 class="font-semibold text-lg text-cyan-300">Vulnerability Management Suite</h4>
+                    <p class="text-slate-300 text-sm">Enterprise-grade vulnerability assessment framework with risk
+                        scoring, evidence collection, impact analysis, and priority-based remediation roadmap
+                        generation.</p>
+                    <p class="text-xs text-slate-400 mt-2">Technologies: Burp, OWASP, Nmap, Reporting</p>
+                    <div class="mt-3 flex gap-2">
+                        <a href="#" class="btn btn-sm btn-outline-light">Github</a>
+                        <a href="#" class="btn btn-sm btn-primary">Live Demo</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TIMELINE -->
+    <section id="timeline" class="py-20">
+        <div class="container mx-auto px-4">
+            <h3 class="text-2xl font-semibold mb-6 neon-text">Experience & Education</h3>
+
+            <div class="timeline space-y-6">
+                <div class="reveal">
+                    <h5 class="font-semibold">Menoufia University</h5>
+                    <p class="text-sm text-slate-300">Faculty of Computers and Information — 4th Year Student</p>
+                </div>
+
+                <div class="reveal">
+                    <h5 class="font-semibold">Digital Egypt Pione Initiative (DEPI) — Round 4</h5>
+                    <p class="text-sm text-slate-300">Enrolled in hands-on cybersecurity training and labs.</p>
+                </div>
+
+                <div class="reveal">
+                    <h5 class="font-semibold">Self Learning Journey</h5>
+                    <p class="text-sm text-slate-300">Projects, labs and capture-the-flag exercises to strengthen
+                        practical skills.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services" class="py-20">
+        <div class="container mx-auto px-4">
+            <h3 class="text-2xl font-semibold mb-6 neon-text">Services</h3>
+            <div class="grid md:grid-cols-4 gap-4">
+                <div class="p-4 bg-black/40 rounded reveal">
+                    <h6 class="font-semibold">SOC Monitoring</h6>
+                    <p class="text-sm text-slate-300">24/7 monitoring and alert triage.</p>
+                </div>
+                <div class="p-4 bg-black/40 rounded reveal">
+                    <h6 class="font-semibold">Security Analysis</h6>
+                    <p class="text-sm text-slate-300">Log correlation and threat intelligence integration.</p>
+                </div>
+                <div class="p-4 bg-black/40 rounded reveal">
+                    <h6 class="font-semibold">Incident Response</h6>
+                    <p class="text-sm text-slate-300">Containment, eradication and post-incident reporting.</p>
+                </div>
+                <div class="p-4 bg-black/40 rounded reveal">
+                    <h6 class="font-semibold">Basic Pen Testing</h6>
+                    <p class="text-sm text-slate-300">Surface-level testing to support remediation plans.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="py-16">
+        <div class="container mx-auto px-6" data-aos="fade-up">
+            <h2 class="section-title">Contact</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mt-6">
+                <form id="contactForm" class="card-glass p-6" novalidate>
+                    <label class="form-label">Name</label>
+                    <input type="text" id="name" placeholder="Your name" class="form-input" required>
+
+                    <label class="form-label">Email</label>
+                    <input type="email" id="email" placeholder="you@example.com" class="form-input" required>
+
+                    <label class="form-label">Message</label>
+                    <textarea id="message" rows="5" class="form-input" placeholder="Brief message" required></textarea>
+
+                    <div class="mt-4 flex gap-3">
+                        <button type="submit" id="sendBtn" class="btn-primary">Send Message</button>
+                        <a href="mailto:you@example.com" class="btn-outline">Email</a>
+                    </div>
+
+                    <div id="contactSuccess" class="mt-3 text-sm text-emerald-400 hidden" role="status"
+                        aria-live="polite">Message sent — I usually reply within 1–2 business days. Thank you!</div>
+                </form>
+
+                <div class="card-glass p-6">
+                    <h3 class="font-semibold">Get in touch</h3>
+                    <p class="text-slate-300 mt-2">I’m always open to opportunities, collaborations, and cybersecurity
+                        discussions.
+                        Whether you have a project, a question, or just want to connect, feel free to reach out.
+                        I’ll be happy to communicate and respond as soon as possible.
+
+                        Let’s work together to make systems more secure.</p>
+
+                    <div class="mt-4 flex flex-wrap gap-2">
+                        <a href="https://github.com/Ahmed-elganiny" target="_blank" rel="noopener"
+                            class="social inline-flex items-center gap-2"><i class="fa-brands fa-github"></i> GitHub</a>
+
+                        <a href="https://www.linkedin.com/in/your-profile" target="_blank" rel="noopener"
+                            class="social inline-flex items-center gap-2"><i class="fa-brands fa-linkedin"></i>
+                            LinkedIn</a>
+
+                        <a href="https://x.com/your-handle" target="_blank" rel="noopener"
+                            class="social inline-flex items-center gap-2"><i class="fa-brands fa-x-twitter"></i> X</a>
+
+                        <a href="https://wa.me/201XXXXXXXXX" target="_blank" rel="noopener"
+                            class="social inline-flex items-center gap-2"><i class="fa-brands fa-whatsapp"></i>
+                            WhatsApp</a>
+
+                        <a href="https://facebook.com/your-profile" target="_blank" rel="noopener"
+                            class="social inline-flex items-center gap-2"><i class="fa-brands fa-facebook"></i>
+                            Facebook</a>
+
+                        <a href="https://instagram.com/your-handle" target="_blank" rel="noopener"
+                            class="social inline-flex items-center gap-2"><i class="fa-brands fa-instagram"></i>
+                            Instagram</a>
+
+                        <a href="https://t.me/your-username" target="_blank" rel="noopener"
+                            class="social inline-flex items-center gap-2"><i class="fa-brands fa-telegram"></i>
+                            Telegram</a>
+                    </div>
+
+                    <hr class="my-4 border-slate-800">
+
+                    <h4 class="font-semibold">Education</h4>
+                    <ul class="mt-2 text-slate-300 text-sm">
+                        <li><strong>B.Sc. in Computer Science (Expected 2026)</strong>, Faculty of Computers and
+                            Information — Menoufia University</li>
+                        <li class="mt-1">Relevant Coursework:
+                            Data Structures,
+                            Databases,
+                            Operating Systems,
+                            Computer Networks,
+                            Information Security,
+                            Software Engineering </li>
+                    </ul><br>
+                    <h4 class="font-semibold">Professional Training </h4>
+                    <ul class="mt-2 text-slate-300 text-sm">
+                        <li><strong>Digital Egypt Pioneers Initiative (DEPI) — Round 4, 2024</strong></li>
+                        <li class="mt-1">Hands-on cybersecurity training focused on SOC operations, SIEM tools, log
+                            analysis, and incident response.</li>
+                    </ul>
+
+                    <h4 class="font-semibold mt-4">Languages</h4>
+                    <div class="mt-2">
+                        <div class="flex items-center justify-between text-sm text-slate-300">
+                            <span>Arabic</span><span>Native</span>
+                        </div>
+                        <div class="h-2 bg-slate-800 rounded mt-1 overflow-hidden">
+                            <div class="progress-bar bg-emerald-500 h-2" data-progress="100" style="width:0%"></div>
+                        </div>
+
+                        <div class="flex items-center justify-between text-sm text-slate-300 mt-3">
+                            <span>English</span><span>Advanced</span>
+                        </div>
+                        <div class="h-2 bg-slate-800 rounded mt-1 overflow-hidden">
+                            <div class="progress-bar bg-amber-400 h-2" data-progress="85" style="width:0%"></div>
+                        </div>
+
+                        <div class="flex items-center justify-between text-sm text-slate-300 mt-3">
+                            <span>French</span><span>Basic</span>
+                        </div>
+                        <div class="h-2 bg-slate-800 rounded mt-1 overflow-hidden">
+                            <div class="progress-bar bg-sky-400 h-2" data-progress="40" style="width:0%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="py-6 bg-black/60 border-t border-slate-800">
+        <div class="container mx-auto px-4 flex flex-col md:flex-row items-center justify-between">
+            <div class="text-sm text-slate-400">© 2026 Ahmed Marzouk — Cybersecurity Engineer</div>
+            <div class="flex gap-4 mt-3 md:mt-0">
+                <a href="https://github.com/your-username" target="_blank" rel="noopener" aria-label="Github"
+                    class="text-slate-300 hover:text-cyan-400 transition-colors"><i
+                        class="fa-brands fa-github text-lg"></i></a>
+                <a href="https://www.linkedin.com/in/your-profile" target="_blank" rel="noopener" aria-label="Linkedin"
+                    class="text-slate-300 hover:text-cyan-400 transition-colors"><i
+                        class="fa-brands fa-linkedin text-lg"></i></a>
+                <a href="mailto:your-email@example.com" aria-label="Email"
+                    class="text-slate-300 hover:text-cyan-400 transition-colors"><i
+                        class="fa-solid fa-envelope text-lg"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
